@@ -1,6 +1,6 @@
 ---
 name: sigmaos-genoffice-docs-maintenance
-description: Maintain SigmaOS-genoffice-docs (system): SigmaOS GenOffice — Document editor component
+description: "Maintain SigmaOS-genoffice-docs (system): SigmaOS GenOffice — Document editor component"
 ---
 
 # SigmaOS-genoffice-docs Maintenance & Parity Skill
