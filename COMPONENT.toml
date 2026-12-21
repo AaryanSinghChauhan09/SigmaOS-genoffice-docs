@@ -2,7 +2,7 @@
 name = "SigmaOS-genoffice-docs"
 version = "0.1.0"
 category = "productivity"
-description = "SigmaOS GenOffice — Document editor component"
+description = "GenOffice document editor library"
 
 [consolidation]
 status = "consolidated"
