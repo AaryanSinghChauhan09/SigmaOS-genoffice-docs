@@ -1,6 +1,6 @@
 # SigmaOS-genoffice-docs
 
-- **Description:** SigmaOS GenOffice — Document editor component
+- **Description:** GenOffice document editor library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~387 non-empty LOC
 - **Tests:** none detected
