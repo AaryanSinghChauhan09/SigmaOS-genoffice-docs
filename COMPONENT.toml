@@ -3,6 +3,7 @@ name = "SigmaOS-genoffice-docs"
 version = "0.1.0"
 category = "productivity"
 description = "GenOffice document editor library"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
